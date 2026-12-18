@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Üst Banner -->
-<img src="./banner.jpg" width="100%" alt="joecanofficial banner" />
-
 # joecanofficial
 `aşk her şeyi affeder mi`
 
@@ -18,7 +15,7 @@
 
 ---
 
-## 💬 discord profile
+## discord profile
 
 <table align="center">
   <tr>
@@ -52,10 +49,10 @@
 </a>
 
 <br/><br/>
-*nothing to lose.*
+*for you.*
 
 ---
 
-<sub>Claimed By Joecan</sub>
+<sub> By Joecan</sub>
 
 </div>

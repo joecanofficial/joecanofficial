@@ -1,6 +1,6 @@
 <div align="center">
 
-# `joecanofficial`
+# `joecan`
 `aşk her şeyi affeder mi`
 
 [![Discord](https://img.shields.io/badge/DISCORD-JOECAN-000000?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/359707577946210305)

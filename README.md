@@ -39,10 +39,10 @@
 
 ---
 
-## 🥀 about me
+## a sense of madness
 
 **joecanofficial**  
-*lost in my own world.*  
+*idgaf*  
 `[ aşk her şeyi affeder mi ]`
 
 <br/>
